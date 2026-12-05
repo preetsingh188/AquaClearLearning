@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaClear - Contact</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kaushan+Script&display=swap">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="contact-bg">
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="../assets/Water Logo.png" alt="AquaClear Logo">
+    </a>
+    <button class="menu-btn" onclick="toggleMenu()">&#9776;</button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="chemistry.html">Chemistry</a></li>
+      <li><a href="earth_and_life.html">Earth And Life</a></li>
+      <li><a href="references.html">References</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Get in Touch</h1>
+    <hr class="divider">
+
+    <section class="contact-layout">
+      <div class="contact-left">
+        <h2>Send a message</h2>
+        <form id="contactForm" onsubmit="sendContactMessage(event)">
+          <div class="form-group">
+            <label for="userName">Name</label>
+            <input type="text" id="userName" class="form-input form-input-name" placeholder="Your name">
+          </div>
+
+          <div class="form-group">
+            <label for="userEmail">Email</label>
+            <input type="email" id="userEmail" class="form-input" placeholder="Your email address">
+          </div>
+
+          <div class="form-group">
+            <label for="userMessage">Message</label>
+            <textarea id="userMessage" class="form-textarea" placeholder="Enter your message here"></textarea>
+          </div>
+
+          <div class="btn-group">
+            <button type="submit" class="btn-grey">Send Message</button>
+            <span class="btn-arrow">&rarr;</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="contact-right">
+        <h2>Other Ways to Contact us</h2>
+        <div class="other-contact-box">
+          <p>Email - hello@mail.bcu.ac.uk</p>
+          <p>Location - Birmingham City University UK</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-left">
+      <p>@2026 AquaClear<br>Birmingham City University<br>Birmingham, B4 7BD<br>United Kingdom</p>
+    </div>
+    <div class="footer-right">
+      <div class="footer-top-group">
+        <img src="../assets/Water Logo.png" alt="AquaClear Logo" class="footer-logo">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+          <li><a href="earth_and_life.html">Earth And Life</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/birminghamcityuniversity/" target="_blank" class="social-badge">f</a>
+        <a href="https://www.linkedin.com/school/birmingham-city-university/" target="_blank" class="social-badge">in</a>
+        <a href="https://www.instagram.com/mybcu/" target="_blank" class="social-badge">ig</a>
+        <a href="https://x.com/MyBCU" target="_blank" class="social-badge">x</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+</body>
+</html>
